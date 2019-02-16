@@ -6,9 +6,10 @@ Fork is at 2/20 10:30 AM UTC. More link updates to come as they are created into
 * https://xwp.fyi
 
 ## Social Media/Discussion Group
-* Reddit: https://www.reddit.com/r/SwapProject/
-* Twitter: https://twitter.com/_realSwap
+* Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * Discord: https://discord.gg/egc4md9
+* Twitter: https://twitter.com/_realSwap
+* Reddit: https://www.reddit.com/r/SwapProject/
 * QQ: 690114865 (Chinese)
 
 ## Mining Rental Service
@@ -41,7 +42,7 @@ Mining XWP pre-fork.
 * node.swap.fyi:19950
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
 * Node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
-* node.pocketwhale.info:19950 (Special thanks to Leafy, NA node)
+* node.pocketwhale.info:19950 (Special thanks to Leafy, high performance North American node)
 
 ## Block Explorer
 https://swap.coinscope.cc/
