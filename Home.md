@@ -51,4 +51,4 @@ https://swap.coinscope.cc/
 https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
 
 ## Donation Address for Bounty, Airdrop, and Development
-fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjW YutRvdoSr2Nps2o5wc
+fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
