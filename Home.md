@@ -41,7 +41,7 @@ Mining XWP pre-fork.
 * node.swap.fyi:19950
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
 * Node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
-* node.pocketwhale.info:19950 (Special thanks to Leafy, high performance North American node)
+* node.pocketwhale.info:19950 (Special thanks to Leafy, NA node)
 
 ## Block Explorer
 https://swap.coinscope.cc/
