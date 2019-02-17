@@ -1,10 +1,6 @@
 Fork is at 2/20 10:30 AM UTC. More link updates to come as they are created into existence.
 
-## Swab Website
-* https://swap.fyi
-* https://xwp.fyi
-
-## Social Media/Discussion Group
+* Website: https://swap.fyi
 * Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * Discord: https://discord.gg/egc4md9
 * Twitter: https://twitter.com/_realSwap
