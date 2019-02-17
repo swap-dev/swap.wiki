@@ -7,13 +7,12 @@ Fork is at 2/20 10:30 AM UTC. More link updates to come as they are created into
 * Reddit: https://www.reddit.com/r/SwapProject/
 * QQ: 690114865 (Chinese)
 
-## Mining Rental Service
-https://www.miningrigrentals.com/rigs/cryptonotefh
-
 ## Swap Wallet 2.0
 All wallets post-fork enabled.
-* https://swap.fyi/#wallets
 * https://github.com/swap-dev/swap/releases
+
+## Mining Rental Service
+https://www.miningrigrentals.com/rigs/cryptonotefh
 
 ## Cuckaroo29s Miners
 Mining XWP post-fork 2/20 10:30 AM UTC.
