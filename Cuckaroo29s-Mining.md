@@ -5,3 +5,11 @@ Supports AMD/NVIDIA minimum 5.5GB GPU VRAM for Windows and Linux. Only existing 
 ## .NET Required
 Download here for Linux, macOS, and Windows.
 * https://dotnet.microsoft.com/download
+
+## Vega Frontier Edition
+
+## Vega 64
+
+## Vega 56
+
+## RX 580
