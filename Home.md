@@ -9,7 +9,7 @@ Fork is at 2/20 10:30 AM UTC. More link updates to come as they are created into
 * QQ: 690114865 (Chinese)
 
 ## Swap Wallet 2.0
-All wallets post-fork enabled.
+Post-fork enabled wallets.
 * https://github.com/swap-dev/swap/releases
 
 ## Mining Rental Service
