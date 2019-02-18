@@ -1,5 +1,5 @@
 ## Cuckaroo29s Miners
-Supports minimum 5.5GB GPU VRAM for Windows and Linux. Only existing Swap miner forked by developer Seb Green from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner).
+Supports AMD/NVIDIA minimum 5.5GB GPU VRAM for Windows and Linux. Only existing Swap miner forked by developer Seb Green from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner).
 * https://github.com/swap-dev/SwapReferenceMiner
 
 ## .NET Required
