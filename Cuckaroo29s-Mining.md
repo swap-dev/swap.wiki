@@ -2,6 +2,6 @@
 Supports AMD/NVIDIA minimum 5.5GB GPU VRAM for Windows and Linux. Only existing Swap miner by developer Seb Green forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). There is 0% fee.
 * https://github.com/swap-dev/SwapReferenceMiner
 
-## .NET Core Required
+## .NET Core Runtime Required
 Download here for Linux, macOS, and Windows.
 * https://dotnet.microsoft.com/download
