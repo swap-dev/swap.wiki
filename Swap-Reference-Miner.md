@@ -21,10 +21,13 @@ Build apps - SDK v2.2.104
 6. Run "SwapReferenceMinerCLI.exe" again
 
 ## Fork ready pools
-* https://cryptoknight.cc/swap
-* https://swap.pocketwhale.info
-* https://swap.herominers.com
+### North America
+* https://www.coinsforhash.com/swap2.0
 * https://miningpool.online/swap
+* https://swap.pocketwhale.info
+### Europe
 * http://bitkitten.xyz
+* https://cryptoknight.cc/swap
+* https://swap.herominers.com
+### Asia
 * https://idpool.majanetwork.com/swap
-* https://www.coinsforhash.com/swap2.0/
