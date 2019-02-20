@@ -8,7 +8,7 @@ Fork is at 2/20 10:30 AM UTC.
 * Reddit: https://www.reddit.com/r/SwapProject
 * QQ: 690114865 (Chinese)
 
-## Swap Wallet 2.0
+## Swap Wallets
 Post-fork enabled wallets.
 * https://github.com/swap-dev/swap/releases
 
