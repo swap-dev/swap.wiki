@@ -23,6 +23,7 @@ Build apps - SDK v2.2.104
 ## Fork ready pools
 ### North America
 * https://www.coinsforhash.com/swap2.0
+* https://swap.fairpool.xyz
 * https://miningpool.online/swap
 * https://swap.miningpool.to
 * https://swap.pocketwhale.info
