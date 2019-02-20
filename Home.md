@@ -19,15 +19,6 @@ Mining XWP post-fork 2/20 10:30 AM UTC.
 Minimum 5.5GB GPU VRAM required. Support for Windows and Linux.
 * https://github.com/swap-dev/SwapReferenceMiner
 
-## CN-Superfast Miners
-Mining XWP pre-fork.
-* XMR-Stak: https://github.com/fireice-uk/xmr-stak
-* XMRigCC: https://github.com/Bendr0id/xmrigCC
-* XMRigCC AMD: https://github.com/Bendr0id/xmrigCC-amd
-* Cast XMR: https://bitcointalk.org/index.php?topic=2256917.0
-* SRB Miner: https://bitcointalk.org/index.php?topic=3167363.0
-* JCE Miner: https://bitcointalk.org/index.php?topic=3281187.0
-
 ## Pools
 * https://miningpoolstats.stream/swap
 * https://www.cryptunit.com/coin/XWP
