@@ -6,7 +6,7 @@ The Swap Reference Miner is for GPUs. It serves as a reference miner for develop
 ## Releases
 * https://github.com/swap-dev/SwapReferenceMiner/releases
 
-## .NET Core Runtime Required
+## .NET Core 2.2 (Build Apps) Required
 Download here for Linux, macOS, and Windows.
 * https://dotnet.microsoft.com/download
 
