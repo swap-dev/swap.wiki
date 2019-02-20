@@ -1,15 +1,10 @@
-## Releases
-https://github.com/swap-dev/SwapReferenceMiner/releases
-
-***
-
-Only available Swap GPU miner forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). The Swap Reference Miner was built as a reference for developers.
+The Swap Reference Miner is for GPUs. It serves as a reference miner for developers and is forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). It is the only known Swap GPU miner.
 * Supports Windows and Linux
 * Supports AMD and NVIDIA
 * Minimum 5.5GB GPU VRAM
 * 0% fee
-
-***
+## Releases
+* https://github.com/swap-dev/SwapReferenceMiner/releases
 
 ## .NET Core Runtime Required
 Download here for Linux, macOS, and Windows.
