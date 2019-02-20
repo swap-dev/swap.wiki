@@ -1,7 +1,7 @@
-Only existing Swap miner by developer Seb Green forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). The Swap Reference Miner was built as a reference for other miner developers.
+Only existing Swap GPU miner by Seb Green forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). The Swap Reference Miner was built as a reference for other miner developers.
+* Windows and Linux
 * Supports AMD/NVIDIA 
 * Minimum 5.5GB GPU VRAM
-* Windows and Linux
 * 0% fee
 
 ***
