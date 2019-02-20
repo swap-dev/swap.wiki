@@ -27,3 +27,4 @@ Build apps - SDK v2.2.104
 * https://miningpool.online/swap
 * http://bitkitten.xyz
 * https://idpool.majanetwork.com/swap
+* https://www.coinsforhash.com/swap2.0/
