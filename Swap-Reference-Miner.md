@@ -5,7 +5,7 @@ Only existing Swap miner by developer Seb Green forked from [GrinGoldMiner](http
 * 0% fee
 
 ***
-## Download
+## Releases
 * https://github.com/swap-dev/SwapReferenceMiner/releases
 
 ## .NET Core Runtime Required
