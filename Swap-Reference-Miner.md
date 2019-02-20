@@ -11,3 +11,5 @@ Only existing Swap miner by developer Seb Green forked from [GrinGoldMiner](http
 ## .NET Core Runtime Required
 Download here for Linux, macOS, and Windows.
 * https://dotnet.microsoft.com/download
+
+## Getting started
