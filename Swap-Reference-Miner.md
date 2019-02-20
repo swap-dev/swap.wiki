@@ -1,5 +1,5 @@
 ## Releases
-* https://github.com/swap-dev/SwapReferenceMiner/releases
+https://github.com/swap-dev/SwapReferenceMiner/releases
 
 ***
 
