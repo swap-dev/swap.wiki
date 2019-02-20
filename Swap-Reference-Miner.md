@@ -14,7 +14,7 @@ Download here for Linux, macOS, and Windows.
 1. Run "SwapReferenceMinerCLI.exe"
 2. Enter pool address
 3. Enter pool port
-4. Enter y/n for TLS
+4. Enter "y" or "n" for TLS
 5. Enter pool login (wallet address)
 6. Enter pool password (worker name)
 7. Close "SwapReferenceMinerCLI.exe"
