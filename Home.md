@@ -15,7 +15,7 @@ Post-fork enabled wallets.
 https://www.miningrigrentals.com/rigs/cryptonotefh
 
 ## Block Explorer
-https://swap.coinscope.cc/
+https://swap.coinscope.cc
 
 ## Blockchain.raw
 https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
