@@ -36,3 +36,4 @@ Build apps - SDK v2.2.104
 * http://swap.pool.krunzy.com
 ### Asia
 * https://idpool.majanetwork.com/swap
+* http://vnpools.tk
