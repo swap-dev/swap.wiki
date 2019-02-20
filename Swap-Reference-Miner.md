@@ -22,7 +22,8 @@ Build apps - SDK v2.2.104
 
 ## Fork ready pools
 * https://cryptoknight.cc/swap
-* http://pocketwhale.info/swap
+* https://swap.pocketwhale.info
 * https://swap.herominers.com
 * https://miningpool.online/swap
 * http://bitkitten.xyz
+* https://idpool.majanetwork.com/swap
