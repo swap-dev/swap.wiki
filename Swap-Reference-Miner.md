@@ -20,9 +20,9 @@ Build apps - SDK v2.2.104
 7. Close "SwapReferenceMinerCLI.exe"
 6. Run "SwapReferenceMinerCLI.exe" again
 
-## Stagenet pools
-* https://cryptoknight.cc/swap2
-* http://pocketwhale.info/swap2_stagenet
+## Fork ready pools
+* https://cryptoknight.cc/swap
+* http://pocketwhale.info/swap
 * https://swap.herominers.com
-* https://miningpool.online/swap2
+* https://miningpool.online/swap
 * http://bitkitten.xyz
