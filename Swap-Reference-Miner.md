@@ -24,6 +24,7 @@ Build apps - SDK v2.2.104
 ### North America
 * https://www.coinsforhash.com/swap2.0
 * https://miningpool.online/swap
+* https://swap.miningpool.to
 * https://swap.pocketwhale.info
 ### Europe
 * https://swap.bitkitten.xyz/
