@@ -31,6 +31,7 @@ Build apps - SDK v2.2.104
 * https://swap.bitkitten.xyz
 * https://cryptoknight.cc/swap
 * https://swap.herominers.com
+* https://swap2.luckypool.io
 * http://swap.pool.krunzy.com
 ### Asia
 * https://idpool.majanetwork.com/swap
