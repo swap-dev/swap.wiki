@@ -1,10 +1,11 @@
 Fork is at 2/20 10:30 AM UTC.
 
 * Website: https://swap.fyi
+* Forum: https://swap-forum.fyi
 * Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * Discord: https://discord.gg/egc4md9
 * Twitter: https://twitter.com/_realSwap
-* Reddit: https://www.reddit.com/r/SwapProject/
+* Reddit: https://www.reddit.com/r/SwapProject
 * QQ: 690114865 (Chinese)
 
 ## Swap Wallet 2.0
