@@ -14,15 +14,6 @@ Post-fork enabled wallets.
 ## Mining Rental Service
 https://www.miningrigrentals.com/rigs/cryptonotefh
 
-## Cuckaroo29s Miners
-Mining XWP post-fork 2/20 10:30 AM UTC.
-Minimum 5.5GB GPU VRAM required. Support for Windows and Linux.
-* https://github.com/swap-dev/SwapReferenceMiner
-
-## Pools
-* https://miningpoolstats.stream/swap
-* https://www.cryptunit.com/coin/XWP
-
 ## Block Explorer
 https://swap.coinscope.cc/
 
