@@ -28,8 +28,9 @@ Build apps - SDK v2.2.104
 * https://swap.miningpool.to
 * https://swap.pocketwhale.info
 ### Europe
-* https://swap.bitkitten.xyz/
+* https://swap.bitkitten.xyz
 * https://cryptoknight.cc/swap
 * https://swap.herominers.com
+* http://swap.pool.krunzy.com
 ### Asia
 * https://idpool.majanetwork.com/swap
