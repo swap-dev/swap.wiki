@@ -22,19 +22,21 @@ Build apps - SDK v2.2.104
 
 ## Fork ready pools
 ### North America
-* https://freehaven.smartcoinpool.com
 * https://www.coinsforhash.com/swap2.0
 * https://swap.fairpool.xyz
+* http://us.swap.pool.krunzy.com
 * https://miningpool.online/swap
 * https://swap.miningpool.to
 * https://swap.pocketwhale.info
+* https://freehaven.smartcoinpool.com
 ### Europe
 * https://swap.bitkitten.xyz
 * https://cryptoknight.cc/swap
 * https://swap.herominers.com
 * https://swap2.luckypool.io
-* http://swap.pool.krunzy.com
+* http://eu.swap.pool.krunzy.com/
 * http://swap.roto2.org
 ### Asia
+* http://ap.swap.pool.krunzy.com
 * https://idpool.majanetwork.com/swap
 * http://vnpools.tk
