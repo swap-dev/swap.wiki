@@ -10,7 +10,7 @@ Fork is at 2/20 10:30 AM UTC.
 
 ## Swap Wallets
 Post-fork enabled wallets.
-* https://github.com/swap-dev/swap/releases
+https://github.com/swap-dev/swap/releases
 
 ## Mining Rental Service
 https://www.miningrigrentals.com/rigs/cuckoocycle29swap
