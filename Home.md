@@ -25,7 +25,7 @@ Successful at block 555.555.
 * https://github.com/swap-dev/SwapReferenceMiner
 * https://github.com/develsoftware/GMinerBetaRelease
 
-## Fork ready pools
+## Pools
 ### North America
 * https://www.coinsforhash.com/swap2.0
 * https://swap.fairpool.xyz
