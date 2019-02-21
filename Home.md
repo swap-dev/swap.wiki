@@ -11,6 +11,10 @@ Fork is at 2/20 10:30 AM UTC.
 ## Swap Wallet 2.0
 https://github.com/swap-dev/swap/releases
 
+## Cuckaroo29s Miners
+https://github.com/swap-dev/SwapReferenceMiner
+https://github.com/develsoftware/GMinerBetaRelease/releases/latest
+
 ## Mining Rental Service
 https://www.miningrigrentals.com/rigs/cuckoocycle29swap
 
