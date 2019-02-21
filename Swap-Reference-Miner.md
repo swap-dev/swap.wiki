@@ -4,13 +4,13 @@ The Swap Reference Miner is for GPUs and is forked from [GrinGoldMiner](https://
 * Minimum 5.5GB GPU VRAM
 * Default 0% Fee
 
-## Github
+## Github repository
 * https://github.com/swap-dev/SwapReferenceMiner
 
-## Latest Release
+## Latest release
 * https://github.com/swap-dev/SwapReferenceMiner/releases/latest
 
-## .NET Core 2.2 Required
+## .NET Core 2.2 required
 Build apps - SDK v2.2.104
 * https://dotnet.microsoft.com/download
 
