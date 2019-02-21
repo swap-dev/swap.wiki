@@ -13,7 +13,7 @@ https://github.com/swap-dev/swap/releases
 
 ## Cuckaroo29s Miners
 * https://github.com/swap-dev/SwapReferenceMiner
-* https://github.com/develsoftware/GMinerBetaRelease/releases/latest
+* https://github.com/develsoftware/GMinerBetaRelease/
 
 ## Mining Rental Service
 https://www.miningrigrentals.com/rigs/cuckoocycle29swap
