@@ -8,8 +8,15 @@ Fork is at 2/20 10:30 AM UTC.
 * Reddit: https://www.reddit.com/r/SwapProject
 * QQ: 690114865 (Chinese)
 
-## Swap Wallet 2.0
-https://github.com/swap-dev/swap/releases
+## CLI/GUI Wallets
+https://github.com/swap-dev/swap/releases/latest
+
+## Paper Wallet
+https://github.com/swap-dev/swap-paperwallet-generator
+https://swap.fyi/paperwallet-alternative.html
+
+## Ledger App
+https://github.com/swap-dev/ledger-app-swap
 
 ## Cuckaroo29s Miners
 * https://github.com/swap-dev/SwapReferenceMiner
