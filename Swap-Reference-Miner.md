@@ -33,8 +33,8 @@ Build apps - SDK v2.2.104
 * https://swap.bitkitten.xyz
 * https://cryptoknight.cc/swap
 * https://swap.herominers.com
+* http://eu.swap.pool.krunzy.com
 * https://swap2.luckypool.io
-* http://eu.swap.pool.krunzy.com/
 * http://swap.roto2.org
 ### Asia
 * http://ap.swap.pool.krunzy.com
