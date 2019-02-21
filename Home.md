@@ -9,27 +9,27 @@ Fork is at 2/20 10:30 AM UTC.
 * QQ: 690114865 (Chinese)
 
 ## CLI/GUI Wallets
-https://github.com/swap-dev/swap/releases/latest
+* https://github.com/swap-dev/swap/releases/latest
 
-## Paper Wallet
-https://github.com/swap-dev/swap-paperwallet-generator
-https://swap.fyi/paperwallet-alternative.html
+## Paper Wallets
+* https://github.com/swap-dev/swap-paperwallet-generator
+* https://swap.fyi/paperwallet-alternative.html
 
 ## Ledger App
-https://github.com/swap-dev/ledger-app-swap
+* https://github.com/swap-dev/ledger-app-swap
 
 ## Cuckaroo29s Miners
 * https://github.com/swap-dev/SwapReferenceMiner
 * https://github.com/develsoftware/GMinerBetaRelease
 
 ## Mining Rental Service
-https://www.miningrigrentals.com/rigs/cuckoocycle29swap
+* https://www.miningrigrentals.com/rigs/cuckoocycle29swap
 
 ## Block Explorer
-https://swap.coinscope.cc
+* https://swap.coinscope.cc
 
 ## Blockchain.raw
-https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
+* https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
 
 ## Remote Nodes
 * node.swap.fyi:19950
@@ -38,4 +38,4 @@ https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
 * node.pocketwhale.info:19950 (Special thanks to Leafy, North American node)
 
 ## Donation Address for Bounty, Airdrop, and Development
-fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
+* fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
