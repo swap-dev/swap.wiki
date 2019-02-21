@@ -7,7 +7,7 @@ The Swap Reference Miner is for GPUs and is forked from [GrinGoldMiner](https://
 ## Github
 * https://github.com/swap-dev/SwapReferenceMiner
 
-## Download latest release
+## Download
 * https://github.com/swap-dev/SwapReferenceMiner/releases/latest
 
 ## .NET Core 2.2 required
