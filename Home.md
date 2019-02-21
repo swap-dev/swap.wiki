@@ -1,4 +1,4 @@
-Fork is at 2/20 10:30 AM UTC.
+Successful at 2/20 10:30 AM UTC.
 
 * Website: https://swap.fyi
 * Forum: https://swap-forum.fyi
