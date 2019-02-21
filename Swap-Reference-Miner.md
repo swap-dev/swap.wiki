@@ -2,7 +2,7 @@ The Swap Reference Miner is for GPUs. It serves as a reference miner for develop
 * Supports Windows, Linux, and Mac
 * Supports AMD and NVIDIA
 * Minimum 5.5GB GPU VRAM
-* 0% fee
+* Fee 0% 
 ## Latest Release
 * https://github.com/swap-dev/SwapReferenceMiner/releases/latest
 
