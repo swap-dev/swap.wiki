@@ -13,7 +13,7 @@ Post-fork enabled wallets.
 * https://github.com/swap-dev/swap/releases
 
 ## Mining Rental Service
-https://www.miningrigrentals.com/rigs/cryptonotefh
+https://www.miningrigrentals.com/rigs/cuckoocycle29swap
 
 ## Block Explorer
 https://swap.coinscope.cc
