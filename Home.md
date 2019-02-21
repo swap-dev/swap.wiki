@@ -23,7 +23,7 @@ Successful at block 555.555.
 
 ## Cuckaroo29s Miners
 * https://github.com/swap-dev/SwapReferenceMiner
-* https://github.com/develsoftware/GMinerBetaRelease
+* https://github.com/develsoftware/GMinerRelease
 
 ## Pool List
 ### North America
