@@ -1,4 +1,4 @@
-Successful at at block 555.555.
+Successful at block 555.555.
 
 * Website: https://swap.fyi
 * Forum: https://swap-forum.fyi
