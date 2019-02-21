@@ -4,7 +4,7 @@ The Swap Reference Miner is for GPUs and is forked from [GrinGoldMiner](https://
 * Minimum 5.5GB GPU VRAM
 * Default 0% Fee
 
-## Github repository
+## Github repo
 * https://github.com/swap-dev/SwapReferenceMiner
 
 ## Latest release
