@@ -4,7 +4,7 @@ The Swap Reference Miner is for GPUs. It serves as a reference miner for develop
 * Minimum 5.5GB GPU VRAM
 * 0% fee
 ## Releases
-* https://github.com/swap-dev/SwapReferenceMiner/releases
+* https://github.com/swap-dev/SwapReferenceMiner/releases/latest
 
 ## .NET Core 2.2 Required
 Build apps - SDK v2.2.104
