@@ -33,6 +33,7 @@ Successful fork at block 555.555.
 * https://miningpool.online/swap
 * https://swap.miningpool.to
 * https://swap.pocketwhale.info
+* https://webxwp.semipool.com
 * https://freehaven.smartcoinpool.com
 ### Europe
 * https://swap.bitkitten.xyz
