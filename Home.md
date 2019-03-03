@@ -41,7 +41,7 @@ Successful fork at block 555.555.
 * https://swap.bitkitten.xyz
 * https://cryptoknight.cc/swap
 * https://swap.herominers.com
-* https://swap.minecrypto.pro/
+* https://swap.minecrypto.pro
 * http://eu.swap.pool.krunzy.com
 * https://swap2.luckypool.io
 * http://swap.roto2.org
