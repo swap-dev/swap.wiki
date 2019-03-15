@@ -1,3 +1,4 @@
+# Cuckaroo29s
 To support Swap mining all you need to do is support the grin nicehash extension (to allow for a 32bit nonce to be declared pool side) and allow for cycle length other than 42. we chose a "round" number you can devide by 8: 32, other coins may use 40 ...
 * Swap uses 32 cycles
 * Grin uses 42 cycles
