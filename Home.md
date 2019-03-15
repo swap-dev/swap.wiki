@@ -1,5 +1,3 @@
-Successful fork at block 555.555.
-
 * Website: https://swap.fyi
 * Forum: https://swap-forum.fyi
 * Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
