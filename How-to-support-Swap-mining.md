@@ -4,8 +4,6 @@ To support Swap mining all you need to do is support the grin nicehash extension
 
 > That's the puropse of the "[Swap Reference Miner](https://github.com/swap-dev/SwapReferenceMiner)". It's not indented to be the primary Swap miner. It's a template, a reference you can test your own miner against. Maybe we should have a "grin-miners" subchannel here at Swap, because Swap miners need to monitor what's happening at Grin.
 
-Seb Green
-
 ## Method one
 This is one way of doing it, a more compatible way would be to "abuse" the nicehash extension, which you want to support anyway.
 
