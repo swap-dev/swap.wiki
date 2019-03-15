@@ -14,5 +14,7 @@ Swap requires a 32 cycle, maybe have that as an optional field in the job. also 
 
 ![](https://pbs.twimg.com/media/DzmGWf1X0AAhj6j.jpg)
 
+Good luck to all developers and miners. Thanks for your support.
+
 Sources
 * https://twitter.com/sebseb7/status/1097053608724570112
