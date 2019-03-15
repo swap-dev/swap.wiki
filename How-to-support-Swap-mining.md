@@ -3,6 +3,7 @@ To support Swap mining all you need to do is support the grin nicehash extension
 > The miner I found only does 0.2 gps on a single CPU core. It's called mean29x8 to be found in tromps cuckaroo repo. It requires 4GB per instance you can run multiple instances. It's not completely optimized, on a large cache CPU 1gps seems possible. Just monitor the grin ecosystem for opensource miners, every single Grin opensource miner can be ported to Swap. We ported GGM to demonstrate the necessary changes. Closed source Grin miners can adopt to Swap by simply looking at the changes we did to GGM.
 
 > That's the puropse of the "[Swap Reference Miner](https://github.com/swap-dev/SwapReferenceMiner)". It's not indented to be the primary Swap miner. It's a template, a reference you can test your own miner against. Maybe we should have a "grin-miners" subchannel here at Swap, because Swap miners need to monitor what's happening at Grin.
+
 Seb Green
 
 ## Method one
