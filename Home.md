@@ -18,6 +18,10 @@ Successful fork at block 555.555.
 ## Ledger App
 * https://github.com/swap-dev/ledger-app-swap
 
+## Exchanges
+* https://tradeogre.com/exchange/BTC-XWP
+* https://wallet.hotdex.eu/market/HOTDEX.XWP_HOTDEX.BTC
+
 ## Mining Rental Service
 * https://www.miningrigrentals.com/rigs/cuckoocycle29swap
 
