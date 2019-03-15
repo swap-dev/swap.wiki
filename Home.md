@@ -32,6 +32,7 @@ Successful fork at block 555.555.
 ## Pools
 * https://swap.fyi/#pools
 * https://miningpoolstats.stream/swap
+* https://www.mimwim.net/coin/XWP
 
 ## Block Explorer
 * https://swap.coinscope.cc
