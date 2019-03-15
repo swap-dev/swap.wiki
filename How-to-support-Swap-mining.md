@@ -1,7 +1,7 @@
 # Cuckaroo29s
 To support Swap mining all you need to do is support the grin nicehash extension (to allow for a 32bit nonce to be declared pool side) and allow for cycle length other than 42. we chose a "round" number you can devide by 8: 32, other coins may use 40 ...
-* Swap uses 32 cycles
-* Grin uses 42 cycles
+* Swap (Cuckaroo29s) uses 32 cycles
+* Grin (Cuckaroo29) uses 42 cycles
 
 > The miner I found only does 0.2 gps on a single CPU core. It's called mean29x8 to be found in [Tromps Cuckaroo Repo](https://github.com/tromp/cuckoo). It requires 4GB per instance you can run multiple instances. It's not completely optimized, on a large cache CPU 1gps seems possible. Just monitor the grin ecosystem for opensource miners, every single Grin opensource miner can be ported to Swap. We ported GGM to demonstrate the necessary changes. Closed source Grin miners can adopt to Swap by simply looking at the changes we did to GGM.
 
