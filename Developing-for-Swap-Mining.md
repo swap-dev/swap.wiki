@@ -16,6 +16,3 @@ This is one way of doing it, a more compatible way would be to "abuse" the niceh
 Swap requires a 32 cycle, maybe have that as an optional field in the job. also important to note: the bitpacking of the cyclehash input data needs to be matched with cycle length.
 
 ![](https://pbs.twimg.com/media/DzmGWf1X0AAhj6j.jpg)
-
-Sources
-* https://twitter.com/sebseb7/status/1097053608724570112
