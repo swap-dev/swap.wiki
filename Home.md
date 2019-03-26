@@ -19,6 +19,8 @@
 ## Exchanges
 * https://tradeogre.com/exchange/BTC-XWP
 * https://wallet.hotdex.eu/market/HOTDEX.XWP_HOTDEX.BTC
+* https://www.citex.co.kr/#/trade/2/44
+* https://www.citex.co.kr/#/trade/1/45
 
 ## Mining Rental Service
 * https://www.miningrigrentals.com/rigs/cuckoocycle29swap
