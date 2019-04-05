@@ -1,5 +1,5 @@
 # Cuckaroo29s
-To support Swap mining all you need to do is support the grin NiceHash extension (to allow for a 32bit nonce to be declared poolside) and allow for cycle length other than 42. we chose a "round" number you can divide by 8: 32, other coins may use 40 ...
+To support Swap mining you need to do is support the grin NiceHash extension (to allow for a 32bit nonce to be declared poolside) and allow for cycle length other than 42. we chose a "round" number you can divide by 8: 32, other coins may use 40 ...
 * Swap (Cuckaroo29s) uses 32 cycles
 * Grin (Cuckaroo29) uses 42 cycles
 
