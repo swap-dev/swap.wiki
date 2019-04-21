@@ -1,38 +1,25 @@
 * Website: https://swap.fyi
 * Forum: https://swap-forum.fyi
-* Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * Discord: https://discord.gg/egc4md9
+* Telegraph: https://t.me/swapxwp
 * Twitter: https://twitter.com/_realSwap
 * Reddit: https://www.reddit.com/r/SwapProject
+* Facebook: https://www.facebook.com/swapproject
+* Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * QQ: 690114865 (Chinese)
 
-## CLI/GUI Wallets
-* https://github.com/swap-dev/swap/releases/latest
-
-## Paper Wallets
-* https://github.com/swap-dev/swap-paperwallet-generator
-* https://swap.fyi/paperwallet-alternative.html
-
-## Ledger App
-* https://github.com/swap-dev/ledger-app-swap
+## Wallets
+* https://swap.fyi/#wallets
 
 ## Exchanges
-* https://tradeogre.com/exchange/BTC-XWP
-* https://wallet.hotdex.eu/market/HOTDEX.XWP_HOTDEX.BTC
-* https://www.citex.co.kr/#/trade/2/44
-* https://www.citex.co.kr/#/trade/1/45
-
-## Mining Rental Service
-* https://www.miningrigrentals.com/rigs/cuckoocycle29swap
+* https://swap.fyi/#exchanges
 
 ## Cuckaroo29s Miners
-* https://github.com/swap-dev/SwapReferenceMiner
-* https://github.com/develsoftware/GMinerRelease
+* https://swap.fyi/#miners
 
 ## Pools
 * https://swap.fyi/#pools
 * https://miningpoolstats.stream/swap
-* https://www.mimwim.net/coin/XWP
 
 ## Block Explorer
 * https://swap.coinscope.cc
