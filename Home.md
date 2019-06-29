@@ -27,7 +27,7 @@
 
 ## Blockchain.raw
 * https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
-* http://58.185.155.109/swap/blockchain.raw (updated hourly) 
+* https://explorer2.xwp.fyi/swap/blockchain.raw (updated hourly) 
 
 ## Remote Nodes
 * node.swap.fyi:19950
