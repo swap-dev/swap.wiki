@@ -22,13 +22,15 @@
 * https://miningpoolstats.stream/swap
 
 ## Block Explorer
-* https://swap.coinscope.cc
+* https://explorer.xwp.fyi
+* https://explorer2.xwp.fyi
 
 ## Blockchain.raw
 * https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
 
 ## Remote Nodes
 * node.swap.fyi:19950
+* node.xwp.fyi:19950
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
 * Node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
 * node.pocketwhale.info:19950 (Special thanks to Leafy, North American node)
