@@ -37,3 +37,6 @@
 
 ## Donation Address for Bounty, Airdrop, and Development
 * fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
+
+## Private View Key
+* 84a6ac951dccea8aa5c23127f9e69bd71222d64c0b560bbec49a6e6c01df1205
