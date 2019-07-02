@@ -24,6 +24,8 @@
 ## Block Explorer
 * https://explorer.xwp.fyi
 * https://explorer2.xwp.fyi
+* https://swap.coinscope.cc
+* https://swap.majanetwork.com
 
 ## Blockchain.raw
 * https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
