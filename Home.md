@@ -2,6 +2,7 @@
 * Forum: https://swap-forum.fyi
 * Discord: https://discord.gg/egc4md9
 * Telegraph: https://t.me/swapxwp
+* Medium: https://medium.com/@Swap_Community
 * Twitter: https://twitter.com/@Swap_Community
 * Reddit: https://www.reddit.com/r/SwapProject
 * Facebook: https://www.facebook.com/swapproject
