@@ -1,5 +1,3 @@
-# Swap Micropool How to Guide
-
 ## Introduction of Swap Micropool Standalone App
 
 One of Swap’s key features is our **15 second block time**. Thanks in large part to the extremely fast verification of shares that C29S enables, pools are able to verify shares extremely fast and with very little overhead. This helps to **propagate a healthy network** with very few orphans and plenty of blocks per day to be found. This means that even small pools can consistently find blocks, which is why Seb Green developed the official MicroPool for Swap.
