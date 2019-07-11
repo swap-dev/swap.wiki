@@ -5,7 +5,7 @@ Node.js 10.0.0 or newer is required.
 
     cd ~
     mkdir swapd && cd $_
-    npm install --save discord.js
+    npm install discordjs/discord.js
 
     # We need to install additional package for REST-API
     npm install node-fetch
