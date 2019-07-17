@@ -1,7 +1,7 @@
 * Website: https://swap.fyi
 * Forum: https://swap-forum.fyi
 * Discord: https://discord.gg/egc4md9
-* Telegraph: https://t.me/swapxwp
+* Telegram: https://t.me/swapxwp
 * Medium: https://medium.com/@Swap_Community
 * Twitter: https://twitter.com/@Swap_Community
 * Reddit: https://www.reddit.com/r/SwapProject
