@@ -33,16 +33,16 @@
 * https://explorer2.xwp.fyi/swap/blockchain.raw (updated hourly) 
 
 ## Remote Nodes
+* node2.pocketwhale.info:19950(Special thanks to Leafy, North American node)
 * node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
-* node.pocketwhale.info:19950 (Special thanks to Leafy, North American node)
-* node2.pocketwhale.info:19950
-* node3.pocketwhale.info:19950
-* node4.pocketwhale.info:19950
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
+* node3.pocketwhale.info:19950 (North American node)
+* node4.pocketwhale.info:19950 (North American node)
 
-Heavy Loaded Nodes (please avoid using them for now):
+Heavy Loaded Nodes (please **avoid **using them for now):
 * node.swap.fyi:19950
 * node.xwp.fyi:19950
+* node.pocketwhale.info:19950 
 
 ## Donation Address for Bounty, Airdrop, and Development
 * fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
