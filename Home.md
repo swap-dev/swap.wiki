@@ -39,7 +39,7 @@
 * node3.pocketwhale.info:19950 (North American node)
 * node4.pocketwhale.info:19950 (North American node)
 
-Heavy Loaded Nodes (please **avoid **using them for now):
+Heavy Loaded Nodes (please **avoid** using them for now):
 * node.swap.fyi:19950
 * node.xwp.fyi:19950
 * node.pocketwhale.info:19950 
