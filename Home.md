@@ -33,9 +33,10 @@
 * https://explorer2.xwp.fyi/swap/blockchain.raw (updated hourly) 
 
 ## Remote Nodes
-* node2.pocketwhale.info:19950(Special thanks to Leafy, North American node)
-* node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
+* autonode.xwp.fyi (Auto-Selection)
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
+* node.bitkitten.xyz:18850 (Special thanks to Rixxter, EU node)
+* node2.pocketwhale.info:19950(Special thanks to Leafy, North American node)
 * node3.pocketwhale.info:19950 (North American node)
 * node4.pocketwhale.info:19950 (North American node)
 
