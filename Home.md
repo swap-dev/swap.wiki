@@ -9,16 +9,16 @@
 * QQ: 690114865 (Chinese)
 
 ## Wallets
-* https://swap.fyi/#wallets
+* https://xwp.one/#wallets
 
 ## Exchanges
-* https://swap.fyi/#exchanges
+* https://xwp.one/#exchanges
 
 ## Cuckaroo29s Miners
-* https://swap.fyi/#miners
+* https://xwp.one/#miners
 
 ## Pools
-* https://swap.fyi/#pools
+* https://xwp.one/#pools
 * https://miningpoolstats.stream/swap
 
 ## Block Explorer
