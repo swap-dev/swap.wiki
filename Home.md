@@ -1,5 +1,4 @@
-* Website: https://swap.fyi | https://xwp.fyi
-* Forum: https://swap-forum.fyi
+* Website: https://xwp.one | https://xwp.fyi
 * Discord: https://discord.gg/egc4md9
 * Telegram: https://t.me/swapxwp
 * Medium: https://medium.com/@Swap_Community
