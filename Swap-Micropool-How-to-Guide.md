@@ -16,7 +16,7 @@ What are some of the benefits of running a MicroPool? Well for starters, how abo
     --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc
     
     Bootstrap Address:
-    node.xwp.fyi
+    autonode.xwp.fyi
 
 ## Installing Swap-Micropool app on Windows 8.1/10
 
