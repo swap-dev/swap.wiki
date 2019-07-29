@@ -22,14 +22,15 @@
 * https://miningpoolstats.stream/swap
 
 ## Block Explorer
+* https://explorer.xwp.one
 * https://explorer.xwp.fyi
 * https://explorer2.xwp.fyi
-* https://swap.coinscope.cc
+* ~~https://swap.coinscope.cc~~
 * https://swap.majanetwork.com
 
 ## Blockchain.raw
 * https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
-* https://explorer2.xwp.fyi/swap/blockchain.raw (updated hourly) 
+* https://explorer2.xwp.fyi/swap/blockchain.raw (updated every 2 hrs) 
 
 ## Remote Nodes
 * autonode.xwp.fyi:19950 (Auto-Selection)
