@@ -8,15 +8,13 @@ What are some of the benefits of running a MicroPool? Well for starters, how abo
 > (Credited to: PharmEcis#7463 | Discord User ID: 187944075561795584)    
 > (Source: http://www.cointainer.life/2019/05/12/swap-micropool-your-definitive-guide-to-soloing-blocks-like-a-pro/)
 
-## Setup Local Daemon (note: Special startup flags on step 3)
+## Setup Daemon    
+❗ **Note: Step 4 is optional. If you are running the daemon/micropool on the same host, please skip this step 4.**
 
-![](https://i.imgur.com/yljPUtx.png)
+![](https://i.imgur.com/23VZUt6.png)
 
     Daemon startup flags:
     --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc
-    
-    Bootstrap Address:
-    autonode.xwp.fyi
 
 ## Installing Swap-Micropool app on Windows 8.1/10
 
@@ -24,7 +22,8 @@ Download: https://github.com/swap-dev/micropool-gui/releases/latest.
 This part is quite straight forward, double click swap-micro-pool-Setup-1_4_0.exe, it will install automatically.    
 Upon installation is completed, the GUI will pop up on your screen like below. Perhaps you have to allow the app to run if Windows Defender ask.
 
-![](https://i.imgur.com/V63kFEx.png)
+![](https://i.imgur.com/V63kFEx.png)   
+❗ _connect ECONNREFUSED x.x.x.x:19950 is indicate that the daemon is likely not synced to the network; restart micropool upon wallet is fully synchronized_ ❗
 
 1. Wallet: Obviously, here is your Swap wallet address
 2. Daemon-Host: This is your local daemon IP address. It could be 127.0.0.1 that on the same machine that you run the Micropool or e.g. 192.168.x.x (your remote daemon IP address that running on another machine in the same network) or use a Public Remote Node provided by communities but here we are recommend using own node to help network decentralization.
@@ -32,7 +31,7 @@ Upon installation is completed, the GUI will pop up on your screen like below. P
 _**Close the app, and re-open to save the settings.**_
 
 3. Log: if you see these messages, congratulations. Your Micropool is able to communicate with daemon, and you can start the mining configuration now.
-4. Log: But if you see these messages, which mean the Micropool is not able to communicate with your daemon. Please ensure daemon is running and setting is correct.
+4. Log: But if you see these messages, which mean the Micropool is not able to communicate with your daemon. Please ensure daemon is running and wallet has fully synchronized.
 
 ## Setup your miner app
 
@@ -54,7 +53,7 @@ You should now be mining on your local MicroPool and seeing results similar to t
 
 ***
 
-If you find this article is informative to you, please consider a kindness donation for Swap ;)   
+If you find this article is informative to you, please consider a kindness donation for Swap 🥰    
 This would help Swap development and bounties giveaways usage.
 
 **Once again, thank you for using Swap!**
