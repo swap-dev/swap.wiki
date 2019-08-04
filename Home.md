@@ -33,17 +33,16 @@
 * https://explorer2.xwp.fyi/swap/blockchain.raw (updated every 2 hrs) 
 
 ## Remote Nodes
+Proxy page - https://autonode.xwp.fyi
 * autonode.xwp.fyi:19950 (Auto-Selection)
 * 58.185.155.109:19950 (Special thanks to Reeyon, Asia node)
+* 94.237.73.118:19950 (Asia - sponsored by Reeyon) 
 * node.bitkitten.xyz:**18850** (Special thanks to Rixxter, EU node)
 * node2.pocketwhale.info:19950 (Special thanks to Leafy, North American node)
 * node3.pocketwhale.info:19950 (North American node)
 * node4.pocketwhale.info:19950 (North American node)
-
-Heavy Loaded Nodes (please **avoid** using them for now):
-* node.swap.fyi:19950
-* node.xwp.fyi:19950
-* node.pocketwhale.info:19950 
+* coinsforhash.com:19950 (US Ohio -sponsored by PuNkYsHuNgRy#3006)
+* Coinsforhash.tk:19950 (US Virginia - sponsored by PuNkYsHuNgRy#3006)
 
 ## Donation Address for Bounty, Airdrop, and Development
 * fh2jc6PbQYd4a5PY3ooPMZiPVniMy4MGcjSRBnoBVc1xLmdCHJ6hc98Ess2hpN2mDgPnCAXtDUUbmjWYutRvdoSr2Nps2o5wc
