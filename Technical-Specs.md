@@ -7,7 +7,7 @@
 * Swap had no governance fees
 * Swap had no bullshits
 ## Proof of Work
-* Cryptonight-Haven (from block 0 - 555554)
+* Cryptonight-Superfast (from block 0 - 555554)
 * [Cuckaroo29s](https://github.com/swap-dev/swap/wiki/Develop-for-Swap-Mining) (from block 555555 - present)/(2019-02-20 10:09:44)
 ## Difficulty Target / Block Target Time
 * 15 seconds
