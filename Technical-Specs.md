@@ -5,7 +5,7 @@
 * Swap had no premine or instamine
 * Swap had no ICO
 * Swap has no governance fees
-* Swap is no bullshit
+* Swap has no bullshit
 ## Proof of Work
 * Cryptonight-Superfast (from block 0 - 555554)
 * [Cuckaroo29s](https://github.com/swap-dev/swap/wiki/Develop-for-Swap-Mining) (from block 555555 - present)/(2019-02-20 10:09:44)
