@@ -16,7 +16,7 @@
 * 18,400,000 XWP
 * When the block reward is below tail emission block reward, the tail emission phase will begin. Block reward will be constant at 0.075 Swap
 * Block rewards as of July 30 - 3.093095 XWP
-* ![Swap Emission](https://i.imgur.com/T4KDMXJ.png?1)
+* ![Swap Emission](https://i.imgur.com/TvFk4Bm.png?1)
 ## Mainnet default ports
 * p2p: 19949
 * rpc: 19950
