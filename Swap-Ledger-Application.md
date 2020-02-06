@@ -11,6 +11,15 @@ This guide takes you through the steps to get Swap wallet and Ledger support for
 * Ledger Live is ready to use
 * Swap GUI Wallet is installed
 
+## Software Dependencies
+This guide can be used for both Windows and Linux. Both system requires Python and the ledgerblue module to be installed. This section will be removed when the application is listed on Ledger Live.
+
+Install Python
+1. Visit the [Python release page](https://www.python.org/downloads/release/python-381/) and install Python for Windows. For linux, using `apt install python3 python3-pip` is enough.
+2. Open up a Powershell prompt for windows or a Terminal for Linux.
+3. Install the ledgerblue module by entering this command for windows `pip install ledgerblue` or this command for Linux `pip3 install ledgerblue`.
+4. Follow the guide by copying and pasting the sideload command. For Linux, replace python with python3 as python refers to version 2.7 which is unsupported.
+
 ## Install XWP app on Ledger Nano S
 1. Open the Manager in Ledger Live.
 2. Connect and unlock your Ledger Nano S.
