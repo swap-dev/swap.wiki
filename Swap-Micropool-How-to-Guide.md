@@ -35,7 +35,7 @@ _**Close the app, and re-open to save the settings.**_
 
 ## Setup your miner app
 
-There are couple of miners available for mining Swap. https://swap.fyi/#miners. We will take GMiner in this guide for example. 
+There are couple of miners available for mining Swap. https://xwp.one/#miners. We will take GMiner in this guide for example. 
 
 ![](https://i.imgur.com/rNxelwK.png)
 
