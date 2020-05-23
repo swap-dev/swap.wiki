@@ -4,7 +4,6 @@
 * Medium: https://medium.com/@Swap_Community
 * Twitter: https://twitter.com/@Swap_Community
 * Reddit: https://www.reddit.com/r/SwapProject
-* Facebook: https://www.facebook.com/swapproject
 * Bitcointalk ANN: https://bitcointalk.org/index.php?topic=5083455.0
 * QQ: 690114865 (Chinese)
 
