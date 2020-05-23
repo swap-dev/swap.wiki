@@ -1,4 +1,4 @@
-* Website: https://xwp.one | https://xwp.fyi
+* Website: https://xwp.one
 * Discord: https://discord.gg/egc4md9
 * Telegram: https://t.me/swapxwp
 * Medium: https://medium.com/@Swap_Community
@@ -23,8 +23,6 @@
 
 ## Block Explorer
 * https://explorer.xwp.one
-* https://explorer.xwp.fyi
-* https://explorer2.xwp.fyi
 * ~~https://swap.coinscope.cc~~
 * https://swap.majanetwork.com
 
