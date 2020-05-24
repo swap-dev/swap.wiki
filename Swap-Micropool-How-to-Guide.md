@@ -25,7 +25,7 @@ Upon installation is completed, the GUI will pop up on your screen like below. P
 ![](https://i.imgur.com/V63kFEx.png)   
 ❗ _connect ECONNREFUSED x.x.x.x:19950 is indicate that the daemon is likely not synced to the network; restart micropool upon wallet is fully synchronized_ ❗
 
-1. Wallet: Obviously, here is your Swap wallet address
+1. Wallet: Obviously, here is your Swap wallet address. The Micropool only supports a standard wallet address that starts with 'fh' and will not work with an exchange address that starts with 'fs' or 'fi'.
 2. Daemon-Host: This is your local daemon IP address. It could be 127.0.0.1 that on the same machine that you run the Micropool or e.g. 192.168.x.x (your remote daemon IP address that running on another machine in the same network) or use a Public Remote Node provided by communities but here we are recommend using own node to help network decentralization.
 
 _**Close the app, and re-open to save the settings.**_
