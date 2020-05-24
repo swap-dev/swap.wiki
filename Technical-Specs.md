@@ -12,6 +12,10 @@
 ## Difficulty Target / Block Target Time
 * 15 seconds
 * Monero DAA
+## Address Prefixes
+*fh = standard address
+*fs = subaddress
+*fi = integrated address
 ## Total Supply and Emission
 * 18,400,000 XWP
 * When the block reward is below tail emission block reward, the tail emission phase will begin. Block reward will be constant at 0.075 Swap
