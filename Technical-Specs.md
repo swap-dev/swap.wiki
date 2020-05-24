@@ -18,7 +18,7 @@
 * Block rewards as of July 30 - 3.093095 XWP
 * Supply Per Million:
 ![Swap Emission](https://raw.githubusercontent.com/swap-dev/media_files/master/swap%20emission%20chart/Swap%20Emission%20Black%20Transparent.png?1)
-## Address Prefixes
+## Wallet Address Prefixes
 * fh = standard address
 * fs = subaddress
 * fi = integrated address
