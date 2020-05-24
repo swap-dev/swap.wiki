@@ -1,4 +1,4 @@
-The Swap Reference Miner is for GPUs and is forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). This miner serves as a reference for developers. It is not recommended for use by miners. The Swap Reference Miner is less efficient than other miners.
+The Swap Reference Miner is for GPUs and is forked from [GrinGoldMiner](https://github.com/mozkomor/GrinGoldMiner). This miner serves as a reference for developers. It is less efficient than other miners and **not recommended for use by miners**.
 * Supports Windows, Linux, and Mac
 * Supports AMD and NVIDIA
 * Minimum 5.5GB GPU VRAM
