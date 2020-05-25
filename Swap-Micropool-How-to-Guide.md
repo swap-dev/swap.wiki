@@ -16,7 +16,7 @@ What are some of the benefits of running a MicroPool? Well for starters, how abo
     Daemon startup flags:
     --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc
 
-## Running Swap-Micropool app for Linux/Mac
+## Running Swap-Micropool app for Linux
 
 To run micropool-gui as a nodejs/electronjs app:
 
