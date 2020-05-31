@@ -16,28 +16,6 @@ What are some of the benefits of running a MicroPool? Well for starters, how abo
     Daemon startup flags:
     --rpc-bind-ip 0.0.0.0 --confirm-external-bind --restricted-rpc
 
-## Running Swap-Micropool app for Linux
-
-To run micropool-gui as a nodejs/electronjs app:
-
-    $ npm install electron -g
-    $ git clone https://github.com/swap-dev/micropool-gui.git
-    $ cd micropool-gui
-    $ npm install
-    $ npm start
-
-## Building Swap-Micropool app for Linux/Mac/Windows
-
-To build the micropool as a standalone executable:
-
-    $ npm install electron-builder -g
-    $ git clone https://github.com/swap-dev/micropool-gui.git
-    $ cd micropool-gui
-    $ npm install
-    $ electron-builder --linux
-    $ electron-builder --windows
-    $ electron-builder --mac
-
 ## Installing Swap-Micropool app on Windows 8.1/10
 
 Download: https://github.com/swap-dev/micropool-gui/releases/latest.    
