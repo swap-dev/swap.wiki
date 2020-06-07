@@ -16,6 +16,9 @@
 ## Cuckaroo29s Miners
 * https://xwp.one/#miners
 
+## Micropool
+* https://xwp.one/#micropool
+
 ## Pools
 * https://xwp.one/#pools
 * https://miningpoolstats.stream/swap
