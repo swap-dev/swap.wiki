@@ -26,8 +26,7 @@
 * https://swap.majanetwork.com
 
 ## Blockchain.raw
-* https://node.pocketwhale.info/swap_blockchain.raw (updated daily@0:00UTC)
-* https://explorer2.xwp.fyi/swap/blockchain.raw (updated every 2 hrs) 
+* https://explorer2.xwp.fyi/swap/blockchain.raw (updated every 12 hrs) 
 
 ## Remote Nodes
 Proxy page - https://autonode.xwp.fyi
